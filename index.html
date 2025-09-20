@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Knowledge Grid Academy - أكاديمية شبكة المعرفة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="language-toggle">
+          <button id="englishBtn" class="lang-btn active" data-lang="en">
+            English
+          </button>
+          <button id="arabicBtn" class="lang-btn" data-lang="ar">
+            العربية
+          </button>
+        </div>
+
+        
+          <div class="academy-info">
+            <h1
+              class="academy-title"
+              data-en="Knowledge Grid Academy"
+              data-ar="أكاديمية شبكة المعرفة"
+            >
+              Knowledge Grid Academy
+            </h1>
+            
+          </div>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <div class="welcome-section">
+          <div class="form-container">
+            
+            
+
+            <form id="welcomeForm" class="welcome-form">
+              <div class="form-group">
+                <label
+                  for="studentName"
+                  class="form-label"
+                  data-en="Enter your name"
+                  data-ar="ادخل اسمك"
+                  >Enter your name</label
+                >
+                <input
+                  type="text"
+                  id="studentName"
+                  name="studentName"
+                  class="form-control name-input"
+                  data-placeholder-en="Your full name"
+                  data-placeholder-ar="اسمك الكامل"
+                  placeholder="Your full name"
+                  required
+                />
+              </div>
+              <button
+                type="submit"
+                class="btn btn--primary btn--lg welcome-btn"
+              >
+                <span class="btn-text" data-en="Next" data-ar="التالي "
+                  >Welcome Me</span
+                >
+                <span class="btn-icon">→</span>
+              </button>
+            </form>
+
+            <div id="welcomeMessage" class="welcome-message hidden">
+              <div class="message-icon">✨</div>
+              <p id="welcomeText" class="message-text"></p>
+              <div class="message-decoration">
+                <span class="decoration-element">📚</span>
+                <span class="decoration-element">🌟</span>
+                <span class="decoration-element">📖</span>
+              </div>
+              <button
+                id="nextStudentBtn"
+                class="btn btn--secondary btn--sm next-btn"
+                data-en="Next Student"
+                data-ar="الطالب التالي"
+              >
+                Next Student
+              </button>
+            </div>
+          </div>
+
+          <div class="academy-features">
+            <div class="feature">
+              <div class="feature-icon">📚</div>
+              <span data-en="Quality Education" data-ar="تعليم عالي الجودة"
+                >Quality Education</span
+              >
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🎯</div>
+              <span data-en="Academic Excellence" data-ar="التميز الأكاديمي"
+                >Academic Excellence</span
+              >
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🌟</div>
+              <span data-en="Bright Future" data-ar="مستقبل مشرق"
+                >Bright Future</span
+              >
+            </div>
+          </div>
+        </div>
+      </main>
+
+      
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
